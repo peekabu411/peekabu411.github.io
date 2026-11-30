@@ -350,7 +350,7 @@
     const button = document.getElementById("copy-redirect-uri"); button.textContent = "Copied"; setTimeout(() => { button.textContent = "Copy URL"; }, 1800);
   });
   // Download every app script at once; async=false still runs them in this order.
-  const APP_SCRIPTS = ["./settings-schema.js?v=I.10.17", "./app/core.js?v=I.10.17", "./app/artwork.js?v=I.10.17", "./app/lyrics.js?v=I.10.17", "./app/shell.js?v=I.10.17", "./app/queue.js?v=I.10.17", "./app/playlists.js?v=I.10.17", "./app/devices.js?v=I.10.17", "./app/player.js?v=I.10.17", "./app/controls.js?v=I.10.17", "./gesture-hints.js?v=I.10.17", "./viewport-resume.js?v=I.10.17", "./track-likes.js?v=I.10.17", "./smart-mix.js?v=I.10.17", "./control-bar.js?v=I.10.17", "./now-playing-tour.js?v=I.10.17", "./settings-help.js?v=I.10.17", "./settings-nav.js?v=I.10.17", "./preset-controls.js?v=I.10.17"];
+  const APP_SCRIPTS = ["./settings-schema.js?v=I.10.18", "./app/core.js?v=I.10.18", "./app/artwork.js?v=I.10.18", "./app/lyrics.js?v=I.10.18", "./app/shell.js?v=I.10.18", "./app/queue.js?v=I.10.18", "./app/playlists.js?v=I.10.18", "./app/devices.js?v=I.10.18", "./app/player.js?v=I.10.18", "./app/controls.js?v=I.10.18", "./gesture-hints.js?v=I.10.18", "./viewport-resume.js?v=I.10.18", "./track-likes.js?v=I.10.18", "./smart-mix.js?v=I.10.18", "./control-bar.js?v=I.10.18", "./now-playing-tour.js?v=I.10.18", "./settings-help.js?v=I.10.18", "./settings-nav.js?v=I.10.18", "./preset-controls.js?v=I.10.18"];
   callback().then(async handled => { if (handled) return; await Promise.all(APP_SCRIPTS.map(load)); }).catch(e => { showConnectionMessage(e.message || "Turntable could not start."); });
 })();
 
