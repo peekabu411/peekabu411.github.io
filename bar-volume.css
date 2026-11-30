@@ -76,3 +76,10 @@
 .visual-control-bar .preview-volume-bar::before {
   display: none;
 }
+
+/* Control bar hidden: the Bar sits in the vertical middle of the screen (I.10.19). Its line keeps
+   the same length; the rail simply spans the full height so the control centres on the screen. */
+#remote[data-current-view="player"][data-control-bar="hidden"][data-control="bar"] .dial-rail {
+  top: 0 !important;
+  bottom: 0 !important;
+}
